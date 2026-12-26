@@ -102,3 +102,4 @@ nav{order:3;width:100%;gap:26px}
 header .bar{padding-bottom:12px;gap:9px}
 }
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important}}
+.overlay button:disabled{opacity:.65;cursor:progress}

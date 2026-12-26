@@ -153,3 +153,4 @@ window.addEventListener('keyup', e => {
 window.addEventListener('blur', () => {if(mode === 'run') toggle('pause');});
 reset();
 labels();
+start.disabled = false;
