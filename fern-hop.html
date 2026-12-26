@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Fern Hop — FernArc Studio</title>
+<meta name="description" content="Play Fern Hop for free in your browser. A one-touch pixel platformer for phones and computers, with no installation or login.">
+<meta name="theme-color" content="#fbf8e9">
+<link rel="icon" href="assets/mark.svg">
+<link rel="preload" href="assets/outfit.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="studio.css">
+<script src="studio.js" defer></script>
+</head>
+<body>
+<header><div class="wrap bar"><a class="brand" href="./"><img src="assets/mark.svg" width="40" height="40" alt="">FernArc Studio</a>
+<nav><a href="./#games"><span data-zh="游戏">Games</span></a><a href="./#studio"><span data-zh="工作室">Studio</span></a><a href="./#contact"><span data-zh="联系">Contact</span></a></nav>
+<button type="button" id="language" aria-label="Switch language · 切换语言"><svg width="19" height="19" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.7" fill="none" aria-hidden="true"><circle cx="12" cy="12" r="9.5"/><ellipse cx="12" cy="12" rx="4" ry="9.5"/><path d="M3 12h18"/></svg><span>中文</span></button></div></header>
+<main>
+<section class="wrap gamepage">
+<div class="explain">
+<a href="./#games" class="back">← <span data-zh="全部游戏">All games</span></a>
+<h1>Fern Hop</h1>
+<div class="tags"><span data-zh="免费">Free</span><b>·</b>HTML5<b>·</b><span data-zh="手机与电脑">Mobile & desktop</span></div>
+<p><span data-zh="和小芽一同跃过月色下的森林。每登上一个新草台得 1 分，每收集一只萤火虫额外得 5 分。试试你能爬多高！">Leap through a moonlit forest with Fern. Each new ledge earns a point, and each firefly adds five. How high can you climb before you fall?</span></p>
+<h2><span data-zh="玩法说明">How to play</span></h2>
+<p><span data-zh="小芽会自动弹跳。按住游戏画面的左侧或右侧控制方向，也可以用键盘方向键。落到下方画面外，游戏结束。">Fern bounces automatically. Hold the left or right side of the game to steer, or use the arrow keys. Stay on the platforms to keep climbing.</span></p>
+<p class="credit"><span data-zh="由 FernArc Studio 开发并发布。">Developed and published by FernArc Studio.</span> <a href="./#contact"><span data-zh="联系支持">Support</span></a></p>
+</div>
+<div id="play">
+<canvas width="320" height="400" tabindex="0" aria-label="Fern Hop"></canvas>
+<div class="hud"><span id="score">0</span><span id="best"></span><button id="pause" hidden aria-label="Pause / 暂停">Ⅱ</button></div>
+<div class="overlay"><img src="assets/fern.png" alt="" width="64" height="64"><strong>Fern Hop</strong><button class="button" id="start"><span data-zh="开始游戏">Start game</span></button></div>
+</div></section>
+<script src="fern-hop.js" defer></script></main>
+<footer><div class="wrap bar"><a class="brand" href="./"><img src="assets/mark.svg" width="40" height="40" alt="">FernArc Studio</a><small>© 2026 FernArc Studio</small><a href="privacy.html"><span data-zh="隐私政策">Privacy policy</span></a></div></footer>
+</body></html>
